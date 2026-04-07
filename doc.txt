@@ -1,0 +1,19 @@
+Code Python qui affiche les 10 premiers nombres premiers:
+
+def premiers_nombres_premiers(n):
+    premiers = []
+    i = 2
+    while len(premiers) < n:
+        for p in premiers:
+            if i % p == 0:
+                break
+        else:
+            premiers.append(i)
+        i += 1
+    return premiers
+
+premiers_dix = premiers_nombres_premiers(10)
+print(premiers_dix)
+
+Résultat :
+[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
